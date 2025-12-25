@@ -1,0 +1,203 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\bekid\\source\\repos\\HarmonyMusicPlayer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8D304334-6CD1-40C6-AE1E-543FFF3003B8}|HarmonyMusicPlayer\\HarmonyMusicPlayer.csproj|c:\\users\\bekid\\source\\repos\\harmonymusicplayer\\harmonymusicplayer\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D304334-6CD1-40C6-AE1E-543FFF3003B8}|HarmonyMusicPlayer\\HarmonyMusicPlayer.csproj|solutionrelative:harmonymusicplayer\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D304334-6CD1-40C6-AE1E-543FFF3003B8}|HarmonyMusicPlayer\\HarmonyMusicPlayer.csproj|c:\\users\\bekid\\source\\repos\\harmonymusicplayer\\harmonymusicplayer\\librarymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D304334-6CD1-40C6-AE1E-543FFF3003B8}|HarmonyMusicPlayer\\HarmonyMusicPlayer.csproj|solutionrelative:harmonymusicplayer\\librarymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D304334-6CD1-40C6-AE1E-543FFF3003B8}|HarmonyMusicPlayer\\HarmonyMusicPlayer.csproj|C:\\Users\\bekid\\source\\repos\\HarmonyMusicPlayer\\harmonymusicplayer\\songitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8D304334-6CD1-40C6-AE1E-543FFF3003B8}|HarmonyMusicPlayer\\HarmonyMusicPlayer.csproj|solutionrelative:harmonymusicplayer\\songitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D304334-6CD1-40C6-AE1E-543FFF3003B8}|HarmonyMusicPlayer\\HarmonyMusicPlayer.csproj|C:\\Users\\bekid\\source\\repos\\HarmonyMusicPlayer\\harmonymusicplayer\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8D304334-6CD1-40C6-AE1E-543FFF3003B8}|HarmonyMusicPlayer\\HarmonyMusicPlayer.csproj|solutionrelative:harmonymusicplayer\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D304334-6CD1-40C6-AE1E-543FFF3003B8}|HarmonyMusicPlayer\\HarmonyMusicPlayer.csproj|c:\\users\\bekid\\source\\repos\\harmonymusicplayer\\harmonymusicplayer\\audioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D304334-6CD1-40C6-AE1E-543FFF3003B8}|HarmonyMusicPlayer\\HarmonyMusicPlayer.csproj|solutionrelative:harmonymusicplayer\\audioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D304334-6CD1-40C6-AE1E-543FFF3003B8}|HarmonyMusicPlayer\\HarmonyMusicPlayer.csproj|c:\\users\\bekid\\source\\repos\\harmonymusicplayer\\harmonymusicplayer\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D304334-6CD1-40C6-AE1E-543FFF3003B8}|HarmonyMusicPlayer\\HarmonyMusicPlayer.csproj|solutionrelative:harmonymusicplayer\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D304334-6CD1-40C6-AE1E-543FFF3003B8}|HarmonyMusicPlayer\\HarmonyMusicPlayer.csproj|c:\\users\\bekid\\source\\repos\\harmonymusicplayer\\harmonymusicplayer\\songitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D304334-6CD1-40C6-AE1E-543FFF3003B8}|HarmonyMusicPlayer\\HarmonyMusicPlayer.csproj|solutionrelative:harmonymusicplayer\\songitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D304334-6CD1-40C6-AE1E-543FFF3003B8}|HarmonyMusicPlayer\\HarmonyMusicPlayer.csproj|c:\\users\\bekid\\source\\repos\\harmonymusicplayer\\harmonymusicplayer\\userdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D304334-6CD1-40C6-AE1E-543FFF3003B8}|HarmonyMusicPlayer\\HarmonyMusicPlayer.csproj|solutionrelative:harmonymusicplayer\\userdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D304334-6CD1-40C6-AE1E-543FFF3003B8}|HarmonyMusicPlayer\\HarmonyMusicPlayer.csproj|c:\\users\\bekid\\source\\repos\\harmonymusicplayer\\harmonymusicplayer\\song.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D304334-6CD1-40C6-AE1E-543FFF3003B8}|HarmonyMusicPlayer\\HarmonyMusicPlayer.csproj|solutionrelative:harmonymusicplayer\\song.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D304334-6CD1-40C6-AE1E-543FFF3003B8}|HarmonyMusicPlayer\\HarmonyMusicPlayer.csproj|c:\\users\\bekid\\source\\repos\\harmonymusicplayer\\harmonymusicplayer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D304334-6CD1-40C6-AE1E-543FFF3003B8}|HarmonyMusicPlayer\\HarmonyMusicPlayer.csproj|solutionrelative:harmonymusicplayer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D304334-6CD1-40C6-AE1E-543FFF3003B8}|HarmonyMusicPlayer\\HarmonyMusicPlayer.csproj|c:\\users\\bekid\\source\\repos\\harmonymusicplayer\\harmonymusicplayer\\properties\\resources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{8D304334-6CD1-40C6-AE1E-543FFF3003B8}|HarmonyMusicPlayer\\HarmonyMusicPlayer.csproj|solutionrelative:harmonymusicplayer\\properties\\resources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\bekid\\source\\repos\\HarmonyMusicPlayer\\HarmonyMusicPlayer\\Form1.cs",
+              "RelativeDocumentMoniker": "HarmonyMusicPlayer\\Form1.cs",
+              "ToolTip": "C:\\Users\\bekid\\source\\repos\\HarmonyMusicPlayer\\HarmonyMusicPlayer\\Form1.cs",
+              "RelativeToolTip": "HarmonyMusicPlayer\\Form1.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAIwEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T21:09:47.025Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\bekid\\source\\repos\\HarmonyMusicPlayer\\HarmonyMusicPlayer\\Form1.cs",
+              "RelativeDocumentMoniker": "HarmonyMusicPlayer\\Form1.cs",
+              "ToolTip": "C:\\Users\\bekid\\source\\repos\\HarmonyMusicPlayer\\HarmonyMusicPlayer\\Form1.cs [Design]",
+              "RelativeToolTip": "HarmonyMusicPlayer\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T17:45:22.592Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "userData.cs",
+              "DocumentMoniker": "C:\\Users\\bekid\\source\\repos\\HarmonyMusicPlayer\\HarmonyMusicPlayer\\userData.cs",
+              "RelativeDocumentMoniker": "HarmonyMusicPlayer\\userData.cs",
+              "ToolTip": "C:\\Users\\bekid\\source\\repos\\HarmonyMusicPlayer\\HarmonyMusicPlayer\\userData.cs",
+              "RelativeToolTip": "HarmonyMusicPlayer\\userData.cs",
+              "ViewState": "AgIAAAgAAAAAmZmZmZkLwBwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T20:48:54.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\bekid\\source\\repos\\HarmonyMusicPlayer\\HarmonyMusicPlayer\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "HarmonyMusicPlayer\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\bekid\\source\\repos\\HarmonyMusicPlayer\\HarmonyMusicPlayer\\Form1.Designer.cs",
+              "RelativeToolTip": "HarmonyMusicPlayer\\Form1.Designer.cs",
+              "ViewState": "AgIAALYBAACANDMzM3MvwMgBAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T15:36:27.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LibraryManager.cs",
+              "DocumentMoniker": "C:\\Users\\bekid\\source\\repos\\HarmonyMusicPlayer\\HarmonyMusicPlayer\\LibraryManager.cs",
+              "RelativeDocumentMoniker": "HarmonyMusicPlayer\\LibraryManager.cs",
+              "ToolTip": "C:\\Users\\bekid\\source\\repos\\HarmonyMusicPlayer\\HarmonyMusicPlayer\\LibraryManager.cs",
+              "RelativeToolTip": "HarmonyMusicPlayer\\LibraryManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T17:56:21.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "songItem.cs",
+              "DocumentMoniker": "C:\\Users\\bekid\\source\\repos\\HarmonyMusicPlayer\\HarmonyMusicPlayer\\songItem.cs",
+              "RelativeDocumentMoniker": "HarmonyMusicPlayer\\songItem.cs",
+              "ToolTip": "C:\\Users\\bekid\\source\\repos\\HarmonyMusicPlayer\\HarmonyMusicPlayer\\songItem.cs",
+              "RelativeToolTip": "HarmonyMusicPlayer\\songItem.cs",
+              "ViewState": "AgIAADEAAAAA0MzMzMz6vxkAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T14:06:02.25Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "songItem.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\bekid\\source\\repos\\HarmonyMusicPlayer\\HarmonyMusicPlayer\\songItem.cs",
+              "RelativeDocumentMoniker": "HarmonyMusicPlayer\\songItem.cs",
+              "ToolTip": "C:\\Users\\bekid\\source\\repos\\HarmonyMusicPlayer\\HarmonyMusicPlayer\\songItem.cs [Design]",
+              "RelativeToolTip": "HarmonyMusicPlayer\\songItem.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T14:03:45.813Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AudioService.cs",
+              "DocumentMoniker": "C:\\Users\\bekid\\source\\repos\\HarmonyMusicPlayer\\HarmonyMusicPlayer\\AudioService.cs",
+              "RelativeDocumentMoniker": "HarmonyMusicPlayer\\AudioService.cs",
+              "ToolTip": "C:\\Users\\bekid\\source\\repos\\HarmonyMusicPlayer\\HarmonyMusicPlayer\\AudioService.cs",
+              "RelativeToolTip": "HarmonyMusicPlayer\\AudioService.cs",
+              "ViewState": "AgIAADAAAAAAnZmZmRkUwD8AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T17:55:08.672Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Song.cs",
+              "DocumentMoniker": "C:\\Users\\bekid\\source\\repos\\HarmonyMusicPlayer\\HarmonyMusicPlayer\\Song.cs",
+              "RelativeDocumentMoniker": "HarmonyMusicPlayer\\Song.cs",
+              "ToolTip": "C:\\Users\\bekid\\source\\repos\\HarmonyMusicPlayer\\HarmonyMusicPlayer\\Song.cs",
+              "RelativeToolTip": "HarmonyMusicPlayer\\Song.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAwAwAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T17:53:29.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\bekid\\source\\repos\\HarmonyMusicPlayer\\HarmonyMusicPlayer\\Program.cs",
+              "RelativeDocumentMoniker": "HarmonyMusicPlayer\\Program.cs",
+              "ToolTip": "C:\\Users\\bekid\\source\\repos\\HarmonyMusicPlayer\\HarmonyMusicPlayer\\Program.cs",
+              "RelativeToolTip": "HarmonyMusicPlayer\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAaGZmZmYcwBAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T22:21:44.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Resources.resx",
+              "DocumentMoniker": "C:\\Users\\bekid\\source\\repos\\HarmonyMusicPlayer\\HarmonyMusicPlayer\\Properties\\Resources.resx",
+              "RelativeDocumentMoniker": "HarmonyMusicPlayer\\Properties\\Resources.resx",
+              "ToolTip": "C:\\Users\\bekid\\source\\repos\\HarmonyMusicPlayer\\HarmonyMusicPlayer\\Properties\\Resources.resx",
+              "RelativeToolTip": "HarmonyMusicPlayer\\Properties\\Resources.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-12-18T21:10:08.576Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
